@@ -1,0 +1,16 @@
+{
+  "name": "FormFlow - Spicen Tech",
+  "short_name": "FormFlow",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "formflow.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
